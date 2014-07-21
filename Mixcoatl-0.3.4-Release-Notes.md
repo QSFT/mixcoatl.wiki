@@ -22,6 +22,10 @@ Announcing mixcoatl 0.3.4!
 
 + Added the ability to pass a date string to the dcm-set-server-terminate utility.
 
+### Bugs and Feature Requests
+
+Submit bugs and feature requests [on the mixcoatl github issues page](https://github.com/enStratus/mixcoatl/issues?milestone=1&page=1&state=open)
+
 ### Community
 
 Wanna help out? Send email to [The Mixcoatl Team](mailto:mixcoatl@enstratius.com)
