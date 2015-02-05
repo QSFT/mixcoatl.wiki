@@ -1,4 +1,4 @@
-Announcing mixcoatl 0.10!
+Announcing mixcoatl 0.10.31!
 
 ## Upgrade Process
 
