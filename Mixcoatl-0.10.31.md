@@ -82,6 +82,23 @@ POST will cause consumption of cloud resources.
 
 [POST testing] (https://gist.github.com/bdwilliams/a335be77cb12bdef06a4#file-gistfile1-txt)
 
+### Other Stuff
+
+* Create machine images (`dcm-create-machine-image`) from a server
+* Deprecate (`dcm-deprecate-machine-image`) a machine image (note that un-deprecate functionality does not exist in the API).
+* Rename a server (`dcm-rename-server`)
+* Can now list servers (`dcm-list-servers`) by region
+* List your mixcoatl version (`mixcoatl -v`)
+* Removed all deployment related scripts from Mixcoatl.
+
+### Roadmap
+
+* Update documentation
+* Allow config file (~/.mixcoatl) with support to quickly change between environments
+* Complete PEP8 code formating (https://www.python.org/dev/peps/pep-0008/)
+* Fully automate the setting up of an environment (users, groups, roles, cloud accounts, budgets, etc.) using the premise of `dcm-api-tests --post`.
+* Add environment information to `mixcoatl -v` such as OS, path, DCM API version, API Key Level (System, Customer, or User), etc.
+
 ### Bugs and Feature Requests
 
 Submit bugs and feature requests [on the mixcoatl github issues page](https://github.com/enStratus/mixcoatl/issues?milestone=1&page=1&state=open)
