@@ -16,6 +16,10 @@ Announcing mixcoatl 0.10.32!
 
 We changed versioning schemes to more closely match the releases of [Dell Cloud Manager] (http://www.enstratius.com/our-product/dcm-new-release)
 
+### Added Dependencies
+
+1.  [dicttoxml](https://pypi.python.org/pypi/dicttoxml)
+2.  [termcolor](https://pypi.python.org/pypi/termcolor)
 
 ## Debug Mode
 
