@@ -1,4 +1,4 @@
-Announcing mixcoatl 0.10.31!
+Announcing mixcoatl 0.10.32!
 
 ## Upgrade Process
 
@@ -12,7 +12,7 @@ Announcing mixcoatl 0.10.31!
 
 ## Versions
 
-0.10.31? But weren't we just on 0.3.4? What gives?
+0.10.32? But weren't we just on 0.3.4? What gives?
 
 We changed versioning schemes to more closely match the releases of [Dell Cloud Manager] (http://www.enstratius.com/our-product/dcm-new-release)
 
